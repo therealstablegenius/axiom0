@@ -5,7 +5,7 @@ set -euo pipefail
 root=/opt/axiom0
 src="$root/integrations/blueback_radio"
 [[ -f "$src/streamer.py" && -f "$src/blueback-radio.service" ]] || { echo "Clone or update AXIOM0 in /opt/axiom0 first."; exit 1; }
-for cmd in python3 ffmpeg systemctl runuser; do
+for cmd in python3 ffmpeg ffprobe espeak-ng systemctl runuser; do
   command -v "$cmd" >/dev/null || { echo "Install $cmd first."; exit 1; }
 done
 getent group blueback >/dev/null || groupadd --system blueback
