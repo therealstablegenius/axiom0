@@ -1,0 +1,25 @@
+[Unit]
+Description=Blueback Radio AXIOM0 AutoDJ
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=blueback
+Group=blueback
+WorkingDirectory=/opt/axiom0
+EnvironmentFile=/etc/blueback-radio/streamer.env
+ExecStart=/opt/axiom0/.venv/bin/python /opt/axiom0/integrations/blueback_radio/streamer.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/srv/blueback-radio/media
+StateDirectory=blueback-radio
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
