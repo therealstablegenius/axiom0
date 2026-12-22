@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "AXIOM0 Living City: local-first municipal occurrence intelligence"
+version: 0.6.0
+authors:
+  - family-names: Rice
+    given-names: Howard
+repository-code: "https://github.com/therealstablegenius/axiom0"
+abstract: >-
+  A local-first reference implementation for working with incomplete public records. It keeps versioned
+  sources, labels claims by evidence status, rejects quotations that are not in the cited version, and writes
+  every action to a signed, hash-chained ledger that can be checked later. Local pilot; not certified for
+  production and not an official system of any city.
+keywords:
+  - municipal government
+  - public records
+  - provenance
+  - incomplete data
+  - audit log
+  - human-in-the-loop
